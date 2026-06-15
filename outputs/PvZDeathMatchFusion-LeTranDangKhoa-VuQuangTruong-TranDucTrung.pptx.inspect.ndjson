@@ -1,0 +1,239 @@
+{"kind":"deck","id":"pr/pfd7ck","name":"Deck"}
+{"kind":"layout","layoutId":"c85f80bc-e66a-4441-a718-52992829ffe3","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"5fbc7ca1-e342-4196-97a4-17de383ce71f","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/fwv1we","slide":1,"title":"PvZ: DeathMatch Fusion","textShapes":4}
+{"kind":"shape","id":"sh/nqxs72x4","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/5kb6xkf6","slide":1,"text":"PvZ: DeathMatch Fusion","textPreview":"PvZ: DeathMatch Fusion","textChars":22,"textLines":1,"bbox":[120,340,1040,78]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":1,"text":"Game thủ thành chiến thuật với Fusion, Ma trận nguyên tố và zombie khắc chế","textPreview":"Game thủ thành chiến thuật với Fusion, Ma trận nguyên tố và zombie khắc chế","textChars":75,"textLines":1,"bbox":[210,420,860,42]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":1,"text":"Lê Trần Đăng Khoa  •  Vũ Quang Trưởng  •  Trần Đức Trung","textPreview":"Lê Trần Đăng Khoa  •  Vũ Quang Trưởng  •  Trần Đức Trung","textChars":56,"textLines":1,"bbox":[240,620,800,30]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":1,"text":"PvZ DeathMatch Fusion  •  1/12","textPreview":"PvZ DeathMatch Fusion  •  1/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"image","id":"im/lc7u54zi","slide":1,"name":"","alt":"background","bbox":[0,0,1280,720]}
+{"kind":"image","id":"im/36hcrmhk","slide":1,"name":"","geometry":"roundRect","alt":"logo","bbox":[455,78,370,260]}
+{"kind":"notes","id":"nt/fwv1we","slide":1,"text":""}
+{"kind":"slide","id":"sl/x3wr45","slide":2,"title":"Đặt vấn đề","textShapes":8}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":2,"text":"Đặt vấn đề","textPreview":"Đặt vấn đề","textChars":10,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":2,"text":"Từ “đặt cây rồi chờ” sang chiến thuật linh hoạt","textPreview":"Từ “đặt cây rồi chờ” sang chiến thuật linh hoạt","textChars":47,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/p4r65wju","slide":2,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/i5sneloj","slide":2,"bbox":[70,180,520,360]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":2,"bbox":[70,180,8,360]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":2,"text":"Vấn đề của lối chơi thủ rùa","textPreview":"Vấn đề của lối chơi thủ rùa","textChars":27,"textLines":1,"bbox":[94,200,472,30]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":2,"text":"• Đội hình sau khi đặt thường đứng yên quá lâu\n• Ít tương tác chéo giữa cây, đạn, zombie và môi trường\n• Người chơi dễ thắng bằng một công thức phòng thủ lặp lại","textPreview":"• Đội hình sau khi đặt thường đứng yên quá lâu | • Ít tương tác chéo giữa cây, đạn, zombie và môi trường | • Người chơi dễ thắng bằng một...","textChars":161,"textLines":3,"bbox":[98,244,472,280]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":2,"bbox":[690,180,520,360]}
+{"kind":"shape","id":"sh/7ed8bat4","slide":2,"bbox":[690,180,8,360]}
+{"kind":"textbox","id":"sh/r2p8nqxs","slide":2,"text":"Hướng giải quyết của dự án","textPreview":"Hướng giải quyết của dự án","textChars":26,"textLines":1,"bbox":[714,200,472,30]}
+{"kind":"textbox","id":"sh/2hwfyxob","slide":2,"text":"• Bàn Tay Ma Thuật cho phép dời cây để đổi đội hình\n• Fusion tạo cây lai, buộc cân nhắc vị trí và tài nguyên\n• Zombie đặc biệt phá đội hình tĩnh: đào hầm, cảm tử, pháp sư","textPreview":"• Bàn Tay Ma Thuật cho phép dời cây để đổi đội hình | • Fusion tạo cây lai, buộc cân nhắc vị trí và tài nguyên | • Zombie đặc biệt phá độ...","textChars":170,"textLines":3,"bbox":[718,244,472,280]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":2,"text":"Mục tiêu thiết kế: người chơi thua vì ra quyết định chậm hoặc sai, không phải vì bị phạt bất ngờ.","textPreview":"Mục tiêu thiết kế: người chơi thua vì ra quyết định chậm hoặc sai, không phải vì bị phạt bất ngờ.","textChars":97,"textLines":1,"bbox":[130,590,1020,34]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":2,"text":"PvZ DeathMatch Fusion  •  2/12","textPreview":"PvZ DeathMatch Fusion  •  2/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/x3wr45","slide":2,"text":""}
+{"kind":"slide","id":"sl/ofja7n","slide":3,"title":"Lối chơi cốt lõi","textShapes":17}
+{"kind":"textbox","id":"sh/t83itgfm","slide":3,"text":"Lối chơi cốt lõi","textPreview":"Lối chơi cốt lõi","textChars":16,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":3,"text":"Sun, thẻ cây và cooldown tạo nhịp chiến thuật","textPreview":"Sun, thẻ cây và cooldown tạo nhịp chiến thuật","textChars":45,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":3,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/4byhgn29","slide":3,"bbox":[80,210,110,110]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":3,"text":"☀️","textPreview":"☀️","textChars":2,"textLines":1,"bbox":[80,230,110,40]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":3,"text":"Thu Sun","textPreview":"Thu Sun","textChars":7,"textLines":1,"bbox":[55,320,160,30]}
+{"kind":"shape","id":"sh/bq1oryts","slide":3,"bbox":[205,248,95,34]}
+{"kind":"shape","id":"sh/47y1kre1","slide":3,"bbox":[330,210,110,110]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":3,"text":"🌱","textPreview":"🌱","textChars":2,"textLines":1,"bbox":[330,230,110,40]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":3,"text":"Chọn cây","textPreview":"Chọn cây","textChars":8,"textLines":1,"bbox":[305,320,160,30]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":3,"bbox":[455,248,95,34]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":3,"bbox":[580,210,110,110]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":3,"text":"🖐️","textPreview":"🖐️","textChars":3,"textLines":1,"bbox":[580,230,110,40]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":3,"text":"Đặt / Dời","textPreview":"Đặt / Dời","textChars":9,"textLines":1,"bbox":[555,320,160,30]}
+{"kind":"shape","id":"sh/g7adsji5","slide":3,"bbox":[705,248,95,34]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":3,"bbox":[830,210,110,110]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":3,"text":"🧬","textPreview":"🧬","textChars":2,"textLines":1,"bbox":[830,230,110,40]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":3,"text":"Fusion","textPreview":"Fusion","textChars":6,"textLines":1,"bbox":[805,320,160,30]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":3,"bbox":[955,248,95,34]}
+{"kind":"shape","id":"sh/cfa9w3m9","slide":3,"bbox":[1080,210,110,110]}
+{"kind":"textbox","id":"sh/1032lszq","slide":3,"text":"🧟","textPreview":"🧟","textChars":2,"textLines":1,"bbox":[1080,230,110,40]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":3,"text":"Chống wave","textPreview":"Chống wave","textChars":10,"textLines":1,"bbox":[1055,320,160,30]}
+{"kind":"shape","id":"sh/judg7ads","slide":3,"bbox":[100,430,480,170]}
+{"kind":"shape","id":"sh/c7u54zid","slide":3,"bbox":[100,430,8,170]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":3,"text":"Quản lý tài nguyên","textPreview":"Quản lý tài nguyên","textChars":18,"textLines":1,"bbox":[124,450,432,30]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":3,"text":"• Sun rơi tự nhiên và sinh từ Sunflower\n• Cooldown ngăn spam cây mạnh\n• Nút CD ON/OFF phục vụ test trong màn thường","textPreview":"• Sun rơi tự nhiên và sinh từ Sunflower | • Cooldown ngăn spam cây mạnh | • Nút CD ON/OFF phục vụ test trong màn thường","textChars":115,"textLines":3,"bbox":[128,494,432,90]}
+{"kind":"shape","id":"sh/jm1cfa9w","slide":3,"bbox":[700,430,480,170]}
+{"kind":"shape","id":"sh/cvixczed","slide":3,"bbox":[700,430,8,170]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":3,"text":"Tương tác tay","textPreview":"Tương tác tay","textChars":13,"textLines":1,"bbox":[724,450,432,30]}
+{"kind":"textbox","id":"sh/val87ed8","slide":3,"text":"• Nhấc cây né Digger/Kamikaze\n• Dời cây để ghép Fusion đúng lúc\n• Cooldown bàn tay giúp cơ chế không quá áp đảo","textPreview":"• Nhấc cây né Digger/Kamikaze | • Dời cây để ghép Fusion đúng lúc | • Cooldown bàn tay giúp cơ chế không quá áp đảo","textChars":111,"textLines":3,"bbox":[728,494,432,90]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":3,"text":"PvZ DeathMatch Fusion  •  3/12","textPreview":"PvZ DeathMatch Fusion  •  3/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/ofja7n","slide":3,"text":""}
+{"kind":"slide","id":"sl/bme6gw","slide":4,"title":"Cơ chế Fusion","textShapes":11}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":4,"text":"Cơ chế Fusion","textPreview":"Cơ chế Fusion","textChars":13,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":4,"text":"Trồng đè hoặc dùng bàn tay để tạo cây cấp cao hơn","textPreview":"Trồng đè hoặc dùng bàn tay để tạo cây cấp cao hơn","textChars":49,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/knih4byh","slide":4,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/vu9knih4","slide":4,"bbox":[120,230,170,115]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":4,"text":"Peashooter\n🌱","textPreview":"Peashooter | 🌱","textChars":13,"textLines":2,"bbox":[130,242,150,97]}
+{"kind":"shape","id":"sh/d0z61032","slide":4,"bbox":[320,260,55,55]}
+{"kind":"shape","id":"sh/kf6dcbul","slide":4,"bbox":[410,230,170,115]}
+{"kind":"textbox","id":"sh/vixczed8","slide":4,"text":"Sunflower\n🌻","textPreview":"Sunflower | 🌻","textChars":12,"textLines":2,"bbox":[420,242,150,97]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":4,"bbox":[620,260,110,55]}
+{"kind":"shape","id":"sh/gfmlkjm1","slide":4,"bbox":[780,218,220,140]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":4,"text":"Solar Shooter\n🌞","textPreview":"Solar Shooter | 🌞","textChars":16,"textLines":2,"bbox":[790,230,200,122]}
+{"kind":"shape","id":"sh/yd0z6103","slide":4,"bbox":[120,445,170,115]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":4,"text":"Wallnut\n🥔","textPreview":"Wallnut | 🥔","textChars":10,"textLines":2,"bbox":[130,457,150,97]}
+{"kind":"shape","id":"sh/g7adsji5","slide":4,"bbox":[320,475,55,55]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":4,"bbox":[410,445,170,115]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":4,"text":"Puff-shroom\n☣️","textPreview":"Puff-shroom | ☣️","textChars":14,"textLines":2,"bbox":[420,457,150,97]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":4,"bbox":[620,475,110,55]}
+{"kind":"shape","id":"sh/g3ex0nux","slide":4,"bbox":[780,433,220,140]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":4,"text":"Toxic Nut\n🧪","textPreview":"Toxic Nut | 🧪","textChars":12,"textLines":2,"bbox":[790,445,200,122]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":4,"bbox":[1020,205,210,355]}
+{"kind":"shape","id":"sh/0fepkzup","slide":4,"bbox":[1020,205,8,355]}
+{"kind":"textbox","id":"sh/bulwval8","slide":4,"text":"Điểm chiến thuật","textPreview":"Điểm chiến thuật","textChars":16,"textLines":1,"bbox":[1044,225,162,30]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":4,"text":"• Hy sinh cây cũ để tạo cây lai mạnh hơn\n• Mỗi công thức vừa là phần thưởng vừa là bài toán vị trí\n• Hiệu ứng ghép có âm thanh, flash và nhãn thông báo","textPreview":"• Hy sinh cây cũ để tạo cây lai mạnh hơn | • Mỗi công thức vừa là phần thưởng vừa là bài toán vị trí | • Hiệu ứng ghép có âm thanh, flash...","textChars":151,"textLines":3,"bbox":[1048,269,162,275]}
+{"kind":"textbox","id":"sh/tovahoza","slide":4,"text":"PvZ DeathMatch Fusion  •  4/12","textPreview":"PvZ DeathMatch Fusion  •  4/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/bme6gw","slide":4,"text":""}
+{"kind":"slide","id":"sl/u53gc2","slide":5,"title":"Ma trận Nguyên tố","textShapes":14}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":5,"text":"Ma trận Nguyên tố","textPreview":"Ma trận Nguyên tố","textChars":17,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":5,"text":"7 hệ độc lập tạo phản ứng chéo có cooldown để tránh perma-stall","textPreview":"7 hệ độc lập tạo phản ứng chéo có cooldown để tránh perma-stall","textChars":63,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/zidonyd0","slide":5,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/svu9knih","slide":5,"bbox":[90,180,160,44]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":5,"text":"🔥 Lửa","textPreview":"🔥 Lửa","textChars":6,"textLines":1,"bbox":[98,188,144,34]}
+{"kind":"shape","id":"sh/ap4r65wj","slide":5,"bbox":[275,180,160,44]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":5,"text":"❄️ Băng","textPreview":"❄️ Băng","textChars":7,"textLines":1,"bbox":[283,188,144,34]}
+{"kind":"shape","id":"sh/sji5snel","slide":5,"bbox":[460,180,160,44]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":5,"text":"⚡ Điện","textPreview":"⚡ Điện","textChars":6,"textLines":1,"bbox":[468,188,144,34]}
+{"kind":"shape","id":"sh/p4r65wju","slide":5,"bbox":[645,180,160,44]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":5,"text":"☣️ Độc","textPreview":"☣️ Độc","textChars":6,"textLines":1,"bbox":[653,188,144,34]}
+{"kind":"shape","id":"sh/7y1kre1w","slide":5,"bbox":[90,250,160,44]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":5,"text":"🌪️ Gió","textPreview":"🌪️ Gió","textChars":7,"textLines":1,"bbox":[98,258,144,34]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":5,"bbox":[275,250,160,44]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":5,"text":"🌑 Bóng Tối","textPreview":"🌑 Bóng Tối","textChars":11,"textLines":1,"bbox":[283,258,144,34]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":5,"bbox":[460,250,160,44]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":5,"text":"☀️ Ánh Sáng","textPreview":"☀️ Ánh Sáng","textChars":11,"textLines":1,"bbox":[468,258,144,34]}
+{"kind":"shape","id":"sh/pkzupwb2","slide":5,"bbox":[70,360,540,230]}
+{"kind":"shape","id":"sh/0z61032l","slide":5,"bbox":[70,360,8,230]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":5,"text":"Phản ứng nổi bật","textPreview":"Phản ứng nổi bật","textChars":16,"textLines":1,"bbox":[94,380,492,30]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":5,"text":"• Lửa + Độc = Khói Độc Miasma xuyên giáp\n• Băng + Điện = Siêu Dẫn giảm giáp vĩnh viễn\n• Băng + Gió = Bão Tuyết đóng băng Kamikaze\n• Bóng Tối + Ánh Sáng = Nhật Thực mở cửa sổ phản công","textPreview":"• Lửa + Độc = Khói Độc Miasma xuyên giáp | • Băng + Điện = Siêu Dẫn giảm giáp vĩnh viễn | • Băng + Gió = Bão Tuyết đóng băng Kamikaze | •...","textChars":183,"textLines":4,"bbox":[98,424,492,150]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":5,"bbox":[690,180,500,410]}
+{"kind":"shape","id":"sh/7mp0bi9s","slide":5,"bbox":[690,180,8,410]}
+{"kind":"textbox","id":"sh/wval87ed","slide":5,"text":"Cân bằng sức mạnh","textPreview":"Cân bằng sức mạnh","textChars":17,"textLines":1,"bbox":[714,200,452,30]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":5,"text":"• Mỗi phản ứng có cooldown riêng\n• CC mạnh không được kích hoạt liên tục\n• Zombie Shaman có thể chặn hiệu ứng, buộc dùng hỏa lực thô","textPreview":"• Mỗi phản ứng có cooldown riêng | • CC mạnh không được kích hoạt liên tục | • Zombie Shaman có thể chặn hiệu ứng, buộc dùng hỏa lực thô","textChars":132,"textLines":3,"bbox":[718,244,452,330]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":5,"text":"PvZ DeathMatch Fusion  •  5/12","textPreview":"PvZ DeathMatch Fusion  •  5/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/u53gc2","slide":5,"text":""}
+{"kind":"slide","id":"sl/gc5hn7","slide":6,"title":"Quân đoàn Zombie khắc chế","textShapes":16}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":6,"text":"Quân đoàn Zombie khắc chế","textPreview":"Quân đoàn Zombie khắc chế","textChars":25,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":6,"text":"Zombie không chỉ trâu máu, mà phá chiến thuật người chơi","textPreview":"Zombie không chỉ trâu máu, mà phá chiến thuật người chơi","textChars":56,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/cvixczed","slide":6,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/nyd0z610","slide":6,"bbox":[80,190,330,330]}
+{"kind":"textbox","id":"sh/udg7adsj","slide":6,"text":"⛏️","textPreview":"⛏️","textChars":2,"textLines":1,"bbox":[100,215,70,60]}
+{"kind":"textbox","id":"sh/54zidony","slide":6,"text":"Digger Zombie","textPreview":"Digger Zombie","textChars":13,"textLines":1,"bbox":[185,222,200,32]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":6,"text":"Đào hầm né đạn, trồi lên hàng sau để cắn lén Sunflower","textPreview":"Đào hầm né đạn, trồi lên hàng sau để cắn lén Sunflower","textChars":54,"textLines":1,"bbox":[108,305,270,110]}
+{"kind":"textbox","id":"sh/judg7ads","slide":6,"text":"Vai trò: ép đổi đội hình","textPreview":"Vai trò: ép đổi đội hình","textChars":24,"textLines":1,"bbox":[108,465,270,30]}
+{"kind":"shape","id":"sh/u9knih4b","slide":6,"bbox":[480,190,330,330]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":6,"text":"💥","textPreview":"💥","textChars":2,"textLines":1,"bbox":[500,215,70,60]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":6,"text":"Kamikaze Zombie","textPreview":"Kamikaze Zombie","textChars":15,"textLines":1,"bbox":[585,222,200,32]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":6,"text":"Ôm bom lao nhanh, có cảnh báo trước khi nổ để người chơi phản ứng","textPreview":"Ôm bom lao nhanh, có cảnh báo trước khi nổ để người chơi phản ứng","textChars":65,"textLines":1,"bbox":[508,305,270,110]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":6,"text":"Vai trò: ép đổi đội hình","textPreview":"Vai trò: ép đổi đội hình","textChars":24,"textLines":1,"bbox":[508,465,270,30]}
+{"kind":"shape","id":"sh/4vmtwra5","slide":6,"bbox":[880,190,330,330]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":6,"text":"🧙","textPreview":"🧙","textChars":2,"textLines":1,"bbox":[900,215,70,60]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":6,"text":"Element Shaman","textPreview":"Element Shaman","textChars":14,"textLines":1,"bbox":[985,222,200,32]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":6,"text":"Tạo khiên kháng hiệu ứng, làm build nguyên tố không thắng một chiều","textPreview":"Tạo khiên kháng hiệu ứng, làm build nguyên tố không thắng một chiều","textChars":67,"textLines":1,"bbox":[908,305,270,110]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":6,"text":"Vai trò: ép đổi đội hình","textPreview":"Vai trò: ép đổi đội hình","textChars":24,"textLines":1,"bbox":[908,465,270,30]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":6,"text":"Thiết kế quan trọng: zombie đặc biệt phải có telegraph rõ để game công bằng.","textPreview":"Thiết kế quan trọng: zombie đặc biệt phải có telegraph rõ để game công bằng.","textChars":76,"textLines":1,"bbox":[170,590,940,34]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":6,"text":"PvZ DeathMatch Fusion  •  6/12","textPreview":"PvZ DeathMatch Fusion  •  6/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/gc5hn7","slide":6,"text":""}
+{"kind":"slide","id":"sl/ayvnm4","slide":7,"title":"Thiết kế 5 màn chơi","textShapes":18}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":7,"text":"Thiết kế 5 màn chơi","textPreview":"Thiết kế 5 màn chơi","textChars":19,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":7,"text":"Mỗi màn mở khóa một bài toán môi trường khác nhau","textPreview":"Mỗi màn mở khóa một bài toán môi trường khác nhau","textChars":49,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":7,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/2t83itgf","slide":7,"bbox":[90,160,1100,64]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":7,"bbox":[115,172,90,38]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":7,"text":"Màn 1","textPreview":"Màn 1","textChars":5,"textLines":1,"bbox":[123,180,74,28]}
+{"kind":"textbox","id":"sh/9knih4by","slide":7,"text":"Thung Lũng Cuồng Phong","textPreview":"Thung Lũng Cuồng Phong","textChars":22,"textLines":1,"bbox":[230,173,330,30]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":7,"text":"Gió lốc, Kamikaze, phản ứng Bão Tuyết","textPreview":"Gió lốc, Kamikaze, phản ứng Bão Tuyết","textChars":37,"textLines":1,"bbox":[590,175,560,28]}
+{"kind":"shape","id":"sh/ra5gbq1o","slide":7,"bbox":[90,248,1100,64]}
+{"kind":"shape","id":"sh/3m94fu18","slide":7,"bbox":[115,260,90,38]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":7,"text":"Màn 2","textPreview":"Màn 2","textChars":5,"textLines":1,"bbox":[123,268,74,28]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":7,"text":"Hầm Mỏ Địa Đạo","textPreview":"Hầm Mỏ Địa Đạo","textChars":14,"textLines":1,"bbox":[230,261,330,30]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":7,"text":"Đá cứng khóa cột sau, Digger phá kinh tế","textPreview":"Đá cứng khóa cột sau, Digger phá kinh tế","textChars":40,"textLines":1,"bbox":[590,263,560,28]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":7,"bbox":[90,336,1100,64]}
+{"kind":"shape","id":"sh/adsji5sn","slide":7,"bbox":[115,348,90,38]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":7,"text":"Màn 3","textPreview":"Màn 3","textChars":5,"textLines":1,"bbox":[123,356,74,28]}
+{"kind":"textbox","id":"sh/sji5snel","slide":7,"text":"Đầm Lầy Thử Nghiệm","textPreview":"Đầm Lầy Thử Nghiệm","textChars":18,"textLines":1,"bbox":[230,349,330,30]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":7,"text":"Bùn độc tẩm đạn, Toxic + Shaman","textPreview":"Bùn độc tẩm đạn, Toxic + Shaman","textChars":31,"textLines":1,"bbox":[590,351,560,28]}
+{"kind":"shape","id":"sh/ap4r65wj","slide":7,"bbox":[90,424,1100,64]}
+{"kind":"shape","id":"sh/yd0z6103","slide":7,"bbox":[115,436,90,38]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":7,"text":"Màn 4","textPreview":"Màn 4","textChars":5,"textLines":1,"bbox":[123,444,74,28]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":7,"text":"Lõi Khí Hậu Hỗn Loạn","textPreview":"Lõi Khí Hậu Hỗn Loạn","textChars":20,"textLines":1,"bbox":[230,437,330,30]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":7,"text":"Sân băng / bão sét, giáp trâu + Kamikaze","textPreview":"Sân băng / bão sét, giáp trâu + Kamikaze","textChars":40,"textLines":1,"bbox":[590,439,560,28]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":7,"bbox":[90,512,1100,64]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":7,"bbox":[115,524,90,38]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":7,"text":"Màn 5","textPreview":"Màn 5","textChars":5,"textLines":1,"bbox":[123,532,74,28]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":7,"text":"Cổng Không Gian Nhật Thực","textPreview":"Cổng Không Gian Nhật Thực","textChars":25,"textLines":1,"bbox":[230,525,330,30]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":7,"text":"Boss Shaman Lord, khiên phản hệ, Eclipse","textPreview":"Boss Shaman Lord, khiên phản hệ, Eclipse","textChars":40,"textLines":1,"bbox":[590,527,560,28]}
+{"kind":"textbox","id":"sh/nih4byhg","slide":7,"text":"PvZ DeathMatch Fusion  •  7/12","textPreview":"PvZ DeathMatch Fusion  •  7/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/ayvnm4","slide":7,"text":""}
+{"kind":"slide","id":"sl/h2zcz8","slide":8,"title":"Kiến trúc kỹ thuật","textShapes":14}
+{"kind":"textbox","id":"sh/vu9knih4","slide":8,"text":"Kiến trúc kỹ thuật","textPreview":"Kiến trúc kỹ thuật","textChars":18,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":8,"text":"Flutter/Dart, tách UI khỏi logic để dễ bảo trì và cân bằng","textPreview":"Flutter/Dart, tách UI khỏi logic để dễ bảo trì và cân bằng","textChars":58,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/d0z61032","slide":8,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/2lszqtcj","slide":8,"bbox":[70,205,200,250]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":8,"text":"views","textPreview":"views","textChars":5,"textLines":1,"bbox":[85,225,170,32]}
+{"kind":"textbox","id":"sh/knih4byh","slide":8,"text":"Màn hình: menu, chọn màn, battle","textPreview":"Màn hình: menu, chọn màn, battle","textChars":32,"textLines":1,"bbox":[88,285,160,120]}
+{"kind":"shape","id":"sh/d8bat47y","slide":8,"bbox":[305,205,200,250]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":8,"text":"widgets","textPreview":"widgets","textChars":7,"textLines":1,"bbox":[320,225,170,32]}
+{"kind":"textbox","id":"sh/val87ed8","slide":8,"text":"Thành phần UI: shop, top bar, pause overlay","textPreview":"Thành phần UI: shop, top bar, pause overlay","textChars":43,"textLines":1,"bbox":[323,285,160,120]}
+{"kind":"shape","id":"sh/judg7ads","slide":8,"bbox":[540,205,200,250]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":8,"text":"models","textPreview":"models","textChars":6,"textLines":1,"bbox":[555,225,170,32]}
+{"kind":"textbox","id":"sh/1032lszq","slide":8,"text":"Plant, Zombie, LevelConfig, BalanceConfig","textPreview":"Plant, Zombie, LevelConfig, BalanceConfig","textChars":41,"textLines":1,"bbox":[558,285,160,120]}
+{"kind":"shape","id":"sh/cfa9w3m9","slide":8,"bbox":[775,205,200,250]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":8,"text":"controllers","textPreview":"controllers","textChars":11,"textLines":1,"bbox":[790,225,170,32]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":8,"text":"Luật combat, wave budget, phản ứng nguyên tố","textPreview":"Luật combat, wave budget, phản ứng nguyên tố","textChars":44,"textLines":1,"bbox":[793,285,160,120]}
+{"kind":"shape","id":"sh/1orytsvu","slide":8,"bbox":[1010,205,200,250]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":8,"text":"services","textPreview":"services","textChars":8,"textLines":1,"bbox":[1025,225,170,32]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":8,"text":"Audio facade: web/native conditional import","textPreview":"Audio facade: web/native conditional import","textChars":43,"textLines":1,"bbox":[1028,285,160,120]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":8,"text":"Nguyên tắc: UI chỉ vẽ trạng thái; logic chiến đấu, phản ứng và wave được tách để test độc lập.","textPreview":"Nguyên tắc: UI chỉ vẽ trạng thái; logic chiến đấu, phản ứng và wave được tách để test độc lập.","textChars":94,"textLines":1,"bbox":[120,560,1040,42]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":8,"text":"PvZ DeathMatch Fusion  •  8/12","textPreview":"PvZ DeathMatch Fusion  •  8/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/h2zcz8","slide":8,"text":""}
+{"kind":"slide","id":"sl/94jfim","slide":9,"title":"Khó khăn & Giải pháp","textShapes":7}
+{"kind":"textbox","id":"sh/72x4nap4","slide":9,"text":"Khó khăn & Giải pháp","textPreview":"Khó khăn & Giải pháp","textChars":20,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":9,"text":"Khoe phần xử lý vấn đề thực tế khi đưa game lên Android/Web","textPreview":"Khoe phần xử lý vấn đề thực tế khi đưa game lên Android/Web","textChars":59,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":9,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/itgfmlkj","slide":9,"bbox":[70,175,540,380]}
+{"kind":"shape","id":"sh/7ed8bat4","slide":9,"bbox":[70,175,8,380]}
+{"kind":"textbox","id":"sh/0z61032l","slide":9,"text":"Âm thanh đa nền tảng","textPreview":"Âm thanh đa nền tảng","textChars":20,"textLines":1,"bbox":[94,195,492,30]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":9,"text":"• Web chặn autoplay nhạc nền\n• Tách game_audio_web.dart và game_audio_stub.dart\n• SFX chuyển sang WAV để Windows/Android ổn định\n• Giữ SFX player tới khi phát xong để không mất tiếng click","textPreview":"• Web chặn autoplay nhạc nền | • Tách game_audio_web.dart và game_audio_stub.dart | • SFX chuyển sang WAV để Windows/Android ổn định | • ...","textChars":188,"textLines":4,"bbox":[98,239,492,300]}
+{"kind":"shape","id":"sh/i5sneloj","slide":9,"bbox":[690,175,540,380]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":9,"bbox":[690,175,8,380]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":9,"text":"Android polish","textPreview":"Android polish","textChars":14,"textLines":1,"bbox":[714,195,492,30]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":9,"text":"• Khóa landscape vì game thiết kế dạng lưới ngang\n• Bật fullscreen immersive để không bị status/navigation bar che\n• Fix pause overlay co giãn trên màn thấp\n• Tăng RAM emulator khi gặp lowmemorykiller","textPreview":"• Khóa landscape vì game thiết kế dạng lưới ngang | • Bật fullscreen immersive để không bị status/navigation bar che | • Fix pause overla...","textChars":200,"textLines":4,"bbox":[718,239,492,300]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":9,"text":"PvZ DeathMatch Fusion  •  9/12","textPreview":"PvZ DeathMatch Fusion  •  9/12","textChars":30,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/94jfim","slide":9,"text":""}
+{"kind":"slide","id":"sl/osqty6","slide":10,"title":"Demo Game","textShapes":4}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":10,"text":"Demo Game","textPreview":"Demo Game","textChars":9,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":10,"text":"Kịch bản trình diễn trong buổi thuyết trình","textPreview":"Kịch bản trình diễn trong buổi thuyết trình","textChars":43,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/4nap4r65","slide":10,"bbox":[60,140,220,5]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":10,"text":"1. Mở menu → chọn màn\n2. Giải thích Sun, cooldown, bàn tay\n3. Đặt cây, nhặt Sun, dời cây\n4. Ghép Fusion và kích hoạt phản ứng nguyên tố\n5. Cho zombie đặc biệt xuất hiện để chứng minh chiến thuật","textPreview":"1. Mở menu → chọn màn | 2. Giải thích Sun, cooldown, bàn tay | 3. Đặt cây, nhặt Sun, dời cây | 4. Ghép Fusion và kích hoạt phản ứng nguyê...","textChars":194,"textLines":5,"bbox":[120,500,1040,120]}
+{"kind":"textbox","id":"sh/4byhgn29","slide":10,"text":"PvZ DeathMatch Fusion  •  10/12","textPreview":"PvZ DeathMatch Fusion  •  10/12","textChars":31,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"image","id":"im/q5o7qpg3","slide":10,"name":"","geometry":"roundRect","alt":"Android menu screenshot","bbox":[80,170,480,270]}
+{"kind":"image","id":"im/jqh0fepk","slide":10,"name":"","geometry":"roundRect","alt":"Android battle screenshot","bbox":[720,170,480,270]}
+{"kind":"notes","id":"nt/osqty6","slide":10,"text":""}
+{"kind":"slide","id":"sl/36sgla","slide":11,"title":"Lộ trình phát triển","textShapes":9}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":11,"text":"Lộ trình phát triển","textPreview":"Lộ trình phát triển","textChars":19,"textLines":1,"bbox":[60,44,860,60]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":11,"text":"Các nâng cấp tiếp theo sau bản prototype","textPreview":"Các nâng cấp tiếp theo sau bản prototype","textChars":40,"textLines":1,"bbox":[64,102,860,34]}
+{"kind":"shape","id":"sh/sfil0rqd","slide":11,"bbox":[60,140,220,5]}
+{"kind":"shape","id":"sh/z61032ls","slide":11,"bbox":[80,185,340,360]}
+{"kind":"shape","id":"sh/al87ed8b","slide":11,"bbox":[80,185,8,360]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":11,"text":"Gameplay","textPreview":"Gameplay","textChars":8,"textLines":1,"bbox":[104,205,292,30]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":11,"text":"• Skill Tree nâng cấp ngoài trận\n• Endless Mode với wave budget tăng dần\n• Boss Fight hoàn chỉnh cho Màn 5\n• Mở khóa cây theo tiến trình từng màn","textPreview":"• Skill Tree nâng cấp ngoài trận | • Endless Mode với wave budget tăng dần | • Boss Fight hoàn chỉnh cho Màn 5 | • Mở khóa cây theo tiến ...","textChars":145,"textLines":4,"bbox":[108,249,292,280]}
+{"kind":"shape","id":"sh/zed8v6ps","slide":11,"bbox":[470,185,340,360]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":11,"bbox":[470,185,8,360]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":11,"text":"Sản phẩm","textPreview":"Sản phẩm","textChars":8,"textLines":1,"bbox":[494,205,292,30]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":11,"text":"• Tối ưu APK nhẹ hơn bằng nén BGM\n• Thay dần emoji bằng sprite đồng bộ\n• Thêm achievements và thống kê sau trận\n• Cân bằng dữ liệu qua config thay vì sửa code","textPreview":"• Tối ưu APK nhẹ hơn bằng nén BGM | • Thay dần emoji bằng sprite đồng bộ | • Thêm achievements và thống kê sau trận | • Cân bằng dữ liệu ...","textChars":158,"textLines":4,"bbox":[498,249,292,280]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":11,"bbox":[860,185,340,360]}
+{"kind":"shape","id":"sh/je9cvixc","slide":11,"bbox":[860,185,8,360]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":11,"text":"Kỹ thuật","textPreview":"Kỹ thuật","textChars":8,"textLines":1,"bbox":[884,205,292,30]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":11,"text":"• Tăng test cho reaction và level modifier\n• Tách BattleScreen nhỏ hơn nữa\n• Lưu tiến trình người chơi local\n• Chuẩn hóa asset license nếu phát hành công khai","textPreview":"• Tăng test cho reaction và level modifier | • Tách BattleScreen nhỏ hơn nữa | • Lưu tiến trình người chơi local | • Chuẩn hóa asset lice...","textChars":158,"textLines":4,"bbox":[888,249,292,280]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":11,"text":"PvZ DeathMatch Fusion  •  11/12","textPreview":"PvZ DeathMatch Fusion  •  11/12","textChars":31,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"notes","id":"nt/36sgla","slide":11,"text":""}
+{"kind":"slide","id":"sl/r6c34n","slide":12,"title":"PvZ: DeathMatch Fusion","textShapes":6}
+{"kind":"textbox","id":"sh/xobm58z2","slide":12,"text":"PvZ: DeathMatch Fusion","textPreview":"PvZ: DeathMatch Fusion","textChars":22,"textLines":1,"bbox":[160,345,960,66]}
+{"kind":"textbox","id":"sh/83itgfml","slide":12,"text":"Prototype game thủ thành chiến thuật trên Flutter, tập trung vào Fusion, nguyên tố, zombie khắc chế và trải nghiệm Android.","textPreview":"Prototype game thủ thành chiến thuật trên Flutter, tập trung vào Fusion, nguyên tố, zombie khắc chế và trải nghiệm Android.","textChars":123,"textLines":1,"bbox":[210,425,860,56]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":12,"text":"Nhóm thực hiện","textPreview":"Nhóm thực hiện","textChars":14,"textLines":1,"bbox":[500,520,280,28]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":12,"text":"Lê Trần Đăng Khoa  •  Vũ Quang Trưởng  •  Trần Đức Trung","textPreview":"Lê Trần Đăng Khoa  •  Vũ Quang Trưởng  •  Trần Đức Trung","textChars":56,"textLines":1,"bbox":[240,558,800,32]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":12,"text":"Cảm ơn thầy/cô và các bạn đã lắng nghe","textPreview":"Cảm ơn thầy/cô và các bạn đã lắng nghe","textChars":38,"textLines":1,"bbox":[330,625,620,28]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":12,"text":"PvZ DeathMatch Fusion  •  12/12","textPreview":"PvZ DeathMatch Fusion  •  12/12","textChars":31,"textLines":1,"bbox":[950,678,260,22]}
+{"kind":"image","id":"im/3q5o7qpg","slide":12,"name":"","geometry":"roundRect","alt":"logo","bbox":[455,75,370,255]}
+{"kind":"notes","id":"nt/r6c34n","slide":12,"text":""}
